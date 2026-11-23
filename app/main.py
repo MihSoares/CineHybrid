@@ -16,7 +16,7 @@ async def lifespan(_: FastAPI):
     yield
 
 
-app = FastAPI(title="Recomendador de Filmes (MovieLens)",
+app = FastAPI(title="CineHybrid - Recomendador de Filmes (MovieLens)",
               description="Recomendação híbrida: filtragem colaborativa + conteúdo (gêneros).",
               version="1.0.0", lifespan=lifespan)
 

@@ -1,5 +1,6 @@
 services:
   api:
+    image: cinehybrid-api
     build: .
     ports:
       - "8000:8000"
@@ -9,6 +10,7 @@ services:
       - dados:/db   # mantém o banco SQLite entre execuções
 
   testes:
+    image: cinehybrid-api
     build: .
     command: pytest -q
     profiles: ["test"]   # só roda com: docker compose --profile test run --rm testes

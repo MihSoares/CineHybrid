@@ -1,4 +1,4 @@
-# Recomendador de Filmes (FastAPI + Docker)
+# CineHybrid — Recomendador de Filmes (FastAPI + Docker)
 
 Trabalho da disciplina de Sistemas de Recomendação. É uma API que recomenda filmes
 usando o dataset **MovieLens (ml-latest-small)**: 9.742 filmes, 610 usuários e 100.836 notas.
