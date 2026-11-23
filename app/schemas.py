@@ -22,7 +22,7 @@ class ItemOut(ItemIn):
 
 class RatingIn(BaseModel):
     item_id: int
-    rating: float = Field(ge=1, le=5)
+    rating: float = Field(ge=0.5, le=5)  # no MovieLens as notas vão de 0.5 a 5
 
 
 class PreferencesIn(BaseModel):
@@ -30,6 +30,14 @@ class PreferencesIn(BaseModel):
 
 
 class Recommendation(BaseModel):
+    item_id: int
+    title: str
+    genres: list[str]
+    score: float
+    reason: str  # explicação de por que o filme foi recomendado
+
+
+class SimilarItem(BaseModel):
     item_id: int
     title: str
     genres: list[str]
