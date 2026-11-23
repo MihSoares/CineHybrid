@@ -1,0 +1,41 @@
+item_id,title,genres
+1,Matrix,Action|Sci-Fi
+2,Blade Runner,Sci-Fi|Thriller
+3,Interestelar,Sci-Fi|Drama
+4,A Origem,Sci-Fi|Thriller|Action
+5,Mad Max: Estrada da Fúria,Action|Adventure
+6,Gladiador,Action|Drama
+7,Os Vingadores,Action|Adventure|Sci-Fi
+8,O Senhor dos Anéis,Adventure|Fantasy
+9,Harry Potter,Adventure|Fantasy|Family
+10,Shrek,Animation|Comedy|Family
+11,Toy Story,Animation|Comedy|Family
+12,Procurando Nemo,Animation|Adventure|Family
+13,Divertida Mente,Animation|Comedy|Drama
+14,Parasita,Drama|Thriller
+15,Cidade de Deus,Crime|Drama
+16,O Poderoso Chefão,Crime|Drama
+17,Pulp Fiction,Crime|Thriller
+18,Seven,Crime|Thriller
+19,O Silêncio dos Inocentes,Crime|Thriller|Horror
+20,O Iluminado,Horror|Thriller
+21,Hereditário,Horror|Drama
+22,Corra!,Horror|Thriller
+23,Titanic,Romance|Drama
+24,La La Land,Romance|Musical|Drama
+25,Orgulho e Preconceito,Romance|Drama
+26,Diário de uma Paixão,Romance|Drama
+27,Superbad,Comedy
+28,"Se Beber, Não Case",Comedy
+29,Meninas Malvadas,Comedy|Teen
+30,Central do Brasil,Drama
+31,O Auto da Compadecida,Comedy|Adventure
+32,Tropa de Elite,Action|Crime|Drama
+33,Coco,Animation|Family|Musical
+34,Moana,Animation|Adventure|Musical
+35,Bohemian Rhapsody,Drama|Musical
+36,Whiplash,Drama|Musical
+37,Jurassic Park,Adventure|Sci-Fi|Thriller
+38,Indiana Jones,Action|Adventure
+39,De Volta para o Futuro,Adventure|Comedy|Sci-Fi
+40,Ex Machina,Sci-Fi|Drama|Thriller
