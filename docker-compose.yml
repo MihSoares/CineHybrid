@@ -1,0 +1,17 @@
+services:
+  api:
+    build: .
+    ports:
+      - "8000:8000"
+    environment:
+      DB_PATH: /db/recomendacao.db
+    volumes:
+      - dados:/db   # mantém o banco SQLite entre execuções
+
+  testes:
+    build: .
+    command: pytest -q
+    profiles: ["test"]   # só roda com: docker compose --profile test run --rm testes
+
+volumes:
+  dados:
